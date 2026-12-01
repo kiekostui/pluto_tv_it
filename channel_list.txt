@@ -1,3 +1,7 @@
+id: 612e05b885183d0007958101, name: Pluto TV Christmas, ch_n: 80
+id: 612ce23f51cce000078eeed5, name: Pluto TV Crackling  Fireplace, ch_n: 85
+id: 6b041907bc7fd34dead49c4e, name: Pluto TV Festive Fireplace, ch_n: 90
+id: 69ef53e12f4d2b4f9c582e76, name: That's Christmas, ch_n: 95
 id: 67b482d52f8d3da5924857c6, name: Streghe, ch_n: 100
 id: 691c5ba253a7a030e7c509d8, name: Distretto di Polizia, ch_n: 115
 id: 62442f28afe626000747f195, name: I Jefferson, ch_n: 120
@@ -30,7 +34,6 @@ id: 608aa5e995132a00075f7005, name: Pluto TV Film Thriller, ch_n: 215
 id: 64808a8c536e0c0008a276d1, name: Pluto TV Legami Letali, ch_n: 220
 id: 608aa4a4cc92820007b663af, name: Pluto TV Film Romantici, ch_n: 224
 id: 608aa512d67fd900072323db, name: Pluto TV Film Commedia, ch_n: 230
-id: 612e05b885183d0007958101, name: Pluto TV Christmas, ch_n: 235
 id: 62e7fb67478a5b0007e6c50c, name: Pluto TV Western, ch_n: 240
 id: 6ab275faa311e7c50eac1243, name: Cine Peplum, ch_n: 245
 id: 65253f9881f942000833ccd5, name: Pluto TV Totò, ch_n: 250
@@ -90,8 +93,8 @@ id: 65b90daed77d450008a43345, name: Pluto TV Anime, ch_n: 720
 id: 6a4399d27d65ad4fa68a8806, name: Mr. Bean, ch_n: 725
 id: 624da1cd2af90c0007c13205, name: Avatar, ch_n: 730
 id: 68adb5853efb41cd97ce413d, name: I Puffi, ch_n: 730
-id: 62b57a6752a0060008bc65cd, name: Due Fantagenitori, ch_n: 735
 id: 6093f9281db477000759fce0, name: SpongeBob, ch_n: 735
+id: 62b57a6752a0060008bc65cd, name: Due Fantagenitori, ch_n: 735
 id: 6093f6f8351eb0000754afb8, name: Pluto TV Cartoni Animati, ch_n: 740
 id: 67f4f99729b03f18cb36647e, name: Pluto TV Kids Classics, ch_n: 745
 id: 686cfdf894a028da3aac4252, name: Barbie & Friends, ch_n: 750
@@ -122,8 +125,6 @@ id: 66c45ba803e3b20008d8c294, name: CNN Headlines International, ch_n: 905
 id: 61b86ea479a4390007c6d5fc, name: Euronews, ch_n: 910
 id: 6971fc932c004063166ac8fd, name: Il Sole24Ore TV, ch_n: 915
 id: 69ef572280ef8232ceef596b, name: That's 60s, ch_n: 920
-id: 612ce23f51cce000078eeed5, name: Pluto TV Fireplace, ch_n: 925
-id: 69ef53e12f4d2b4f9c582e76, name: That's Christmas, ch_n: 925
 id: 69ef54f3c700cf0140272def, name: That's 80s, ch_n: 930
 id: 69ef55c3b80e144b55d74e36, name: That's 90s/00s, ch_n: 935
 id: 69ef5682980899a9edf1a884, name: That's Rock, ch_n: 940
