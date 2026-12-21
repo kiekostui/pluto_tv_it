@@ -1,4 +1,3 @@
-id: 685a807bd6388ff720b7e3ac, name: BBC Earth, ch_n: 50
 id: 612e05b885183d0007958101, name: Pluto TV Christmas, ch_n: 80
 id: 612ce23f51cce000078eeed5, name: Pluto TV Crackling  Fireplace, ch_n: 85
 id: 6b041907bc7fd34dead49c4e, name: Pluto TV Festive Fireplace, ch_n: 90
@@ -94,8 +93,8 @@ id: 65b90daed77d450008a43345, name: Pluto TV Anime, ch_n: 720
 id: 6a4399d27d65ad4fa68a8806, name: Mr. Bean, ch_n: 725
 id: 624da1cd2af90c0007c13205, name: Avatar, ch_n: 730
 id: 68adb5853efb41cd97ce413d, name: I Puffi, ch_n: 730
-id: 6093f9281db477000759fce0, name: SpongeBob, ch_n: 735
 id: 62b57a6752a0060008bc65cd, name: Due Fantagenitori, ch_n: 735
+id: 6093f9281db477000759fce0, name: SpongeBob, ch_n: 735
 id: 6093f6f8351eb0000754afb8, name: Pluto TV Cartoni Animati, ch_n: 740
 id: 67f4f99729b03f18cb36647e, name: Pluto TV Kids Classics, ch_n: 745
 id: 686cfdf894a028da3aac4252, name: Barbie & Friends, ch_n: 750
@@ -116,6 +115,7 @@ id: 60801976f92a750007a0699c, name: Pluto TV Real Life, ch_n: 820
 id: 63c923944207be0007fd0887, name: Pluto TV Viaggi, ch_n: 825
 id: 6661739641af6400080cd8f1, name: Extreme Makeover Home Edition, ch_n: 830
 id: 69b1489b5828e7c242d83064, name: Space Live, ch_n: 835
+id: 685a807bd6388ff720b7e3ac, name: BBC Earth, ch_n: 835
 id: 608aa8a5709d6b0007b132fe, name: Pluto TV Documentari, ch_n: 840
 id: 65253fdf3fd33c00080214a3, name: Pluto TV Storia, ch_n: 845
 id: 6a439aae539f6cfa9cd04d27, name: Pluto TV Arte, ch_n: 850
