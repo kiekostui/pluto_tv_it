@@ -3,7 +3,6 @@ id: 612ce23f51cce000078eeed5, name: Pluto TV Crackling  Fireplace, ch_n: 85
 id: 6b041907bc7fd34dead49c4e, name: Pluto TV Festive Fireplace, ch_n: 90
 id: 67b482d52f8d3da5924857c6, name: Streghe, ch_n: 100
 id: 691c5ba253a7a030e7c509d8, name: Distretto di Polizia, ch_n: 115
-id: 62442f28afe626000747f195, name: I Jefferson, ch_n: 120
 id: 6245d3792792150007e20634, name: Settimo Cielo, ch_n: 125
 id: 67d9836ba1609bdb523f0c9d, name: Relic Hunter, ch_n: 130
 id: 691c5b2e74baa89ef7230baf, name: Nina, ch_n: 135
@@ -41,11 +40,9 @@ id: 608aa7d8359b270007861489, name: Pluto TV Cinema Italiano, ch_n: 260
 id: 671754d8e482950008962aaf, name: Cinema Poliziottesco, ch_n: 265
 id: 66335489307fa300082bd6e4, name: Pluto TV Eros, ch_n: 270
 id: 6911c9704316999535eb21cf, name: Pluto TV Notti di Passione, ch_n: 275
-id: 6786235bd648bf0008c2780a, name: Pluto TV Cinema Orientale, ch_n: 280
-id: 68750875759366af05a151ce, name: Pluto TV Film Storici, ch_n: 285
-id: 65f865a62873090008d06382, name: Duri a Morire, ch_n: 290
-id: 6536608b4f123d000876b78b, name: Gli Immortali – Seagal vs Lundgren, ch_n: 295
-id: 653660b4295b840008a70ba3, name: CineThriller, ch_n: 300
+id: 65f865a62873090008d06382, name: Duri a Morire, ch_n: 280
+id: 6536608b4f123d000876b78b, name: Gli Immortali – Seagal vs Lundgren, ch_n: 285
+id: 653660b4295b840008a70ba3, name: CineThriller, ch_n: 290
 id: 66c35c0c92b1af0008c8e83a, name: Horror Club, ch_n: 325
 id: 66c70033b1a34600087bb09a, name: Pluto TV Paranormal, ch_n: 330
 id: 62e8d5369e48940007fc1dc1, name: The Asylum, ch_n: 340
@@ -72,14 +69,12 @@ id: 64c109a4798def0008a6e03e, name: Top Gear, ch_n: 535
 id: 69690bb672db627531285928, name: NFL Channel, ch_n: 540
 id: 691c5bef3a369d8f40192e71, name: Inter 24/7, ch_n: 545
 id: 69148c76e9dec35c9269a16c, name: Pluto TV Snooker 900, ch_n: 550
-id: 696e0fe49ba4ac18057433ac, name: Rally TV, ch_n: 555
 id: 6971fc6dca441014e4600f2c, name: Automoto, ch_n: 560
 id: 660bfc4424e1d000085b5f93, name: FIFA+, ch_n: 565
 id: 608016e446d73500075ea7e0, name: World Poker Tour, ch_n: 570
 id: 608030eff4b6f70007e1684c, name: Pluto TV Sport, ch_n: 575
 id: 679203d4bc03978b9b4b79a6, name: UFC, ch_n: 580
 id: 671655b2daad7f00085d202d, name: MODUS Super Series Darts, ch_n: 585
-id: 62bc1f502b70e3000706298e, name: South Park, ch_n: 610
 id: 6602acadb2abe500081cf28a, name: I soliti idioti, ch_n: 615
 id: 609404b0a8ec810007d8de9d, name: Pluto TV Scherzi e risate, ch_n: 620
 id: 608014d19a26320007c92ab6, name: FailArmy, ch_n: 625
